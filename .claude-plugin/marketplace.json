@@ -1,0 +1,8 @@
+{
+  "name": "design-prodigy",
+  "description": "Ainan's design skills",
+  "owner": { "name": "Ainan" },
+  "plugins": [
+    { "name": "design-prodigy", "source": "./", "description": "UX research, UX and UI checklists, guided UI design and Figma file organizing." }
+  ]
+}
