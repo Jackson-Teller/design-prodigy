@@ -8,6 +8,7 @@ A design partner for Claude. Ask for "design prodigy", or go straight to a part:
 | `/design-prodigy:ux-research` | Does the research and adds the findings to your file |
 | `/design-prodigy:ux-checklist` | Checks the UX in six steps and asks you at each one |
 | `/design-prodigy:ui-design` | Asks you about every decision, then creates the design |
+| `/design-prodigy:mobile-app-ui` | Designs phone app screens with you, using patterns from about 45 real apps |
 | `/design-prodigy:ui-checklist` | Checks the visual design in six steps |
 | `/design-prodigy:organize` | Organizes a Figma file with the Organize kit |
 

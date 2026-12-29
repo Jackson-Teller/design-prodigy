@@ -1,6 +1,6 @@
 # Saving progress
 
-Keep one folder per project in the user's working folder: `design-prodigy/<project-name>/`. If it exists, read `progress.md` in it before doing anything and do not repeat finished work.
+Keep one folder per project in the user's working folder: `design-prodigy/<project-name>/`. If the working folder is the user's home folder, use `Documents/design-prodigy/<project-name>/`. Never save projects inside the plugin's own repository, because that is public. If the project folder exists, read `progress.md` in it before doing anything and do not repeat finished work.
 
 | File | Holds |
 |---|---|

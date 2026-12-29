@@ -1,11 +1,13 @@
 ---
 name: ui-design
-description: "Read this FIRST, before writing or drawing any interface. The user wants to be asked about every design decision (direction, colour, type, layout, shape, icons, content, states) before anything is created, so designing straight away is wrong even when the request looks complete. Use whenever the user asks for a UI design, a screen, page, app, website, dashboard, landing page or component to be designed or redesigned, or a visual direction or style, in Figma, HTML or code - for example \"I want a UI design for...\", \"design a home screen\", \"make this page look better\"."
+description: "Read this FIRST, before writing or drawing any interface. The user wants to be asked about every design decision (direction, colour, type, layout, shape, icons, content, states) before anything is created, so designing straight away is wrong even when the request looks complete. Use whenever the user asks for a UI design, a screen, page, web app, website, dashboard, landing page or component to be designed or redesigned, or a visual direction or style, in Figma, HTML or code (for phone apps use mobile-app-ui instead) - for example \"I want a UI design for...\", \"design a landing page\", \"make this page look better\"."
 ---
 
 # UI Design
 
 The user makes the decisions. You bring good options, recommend one, and build exactly what was chosen.
+
+For a phone app, use the `design-prodigy:mobile-app-ui` sub-skill instead.
 
 ## 1. Collect what is already decided
 
