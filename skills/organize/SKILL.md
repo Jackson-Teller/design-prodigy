@@ -1,6 +1,6 @@
 ---
 name: organize
-description: Organizes a Figma file with the owner's Organize kit - page order, cover, readme, section headers, titles, statuses, sticky notes, documentation and an archive. Use when the user asks to organize, tidy, clean up or structure a Figma file, add a cover, headers or statuses, or mentions the Organize kit or plugin. Do not reorganize a file unless asked.
+description: "Organizes a Figma file with the owner's Organize kit: page order, cover, headers, statuses, notes, archive. Use only when the user asks to organize, tidy or structure a Figma file."
 ---
 
 # Organize
@@ -11,7 +11,7 @@ Run this only on request. Moving things in someone's file is disruptive, so noth
 
 ## 1. Look
 
-Needs the Figma connection. Load `figma:figma-use`. Read [references/kit.md](references/kit.md) for component keys, properties and known problems. List pages, top-level frames, sizes, positions and overlaps, and look at screenshots of crowded pages.
+Needs the Figma connection. Load `figma:figma-use`. Read [references/kit.md](references/kit.md) for component keys, properties and known problems. List pages, top-level frames, sizes, positions and overlaps as data. Take a picture only where names do not tell what a frame is.
 
 ## 2. Plan and ask
 
@@ -35,4 +35,4 @@ Show the plan and get a yes:
 
 ## 4. Check
 
-Count the frames before and after; the numbers must match. Look at a screenshot of each changed page for overlaps, cut-off text and wrong theme colours. Save progress (`../design-prodigy/references/progress.md`) and tell the user what moved, in a short list.
+Count the frames before and after; the numbers must match. Check overlaps from positions, and take one picture per page header for cut-off text and wrong theme colours. Save progress (`../design-prodigy/references/shared.md`) and tell the user what moved, in a short list.

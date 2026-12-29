@@ -1,6 +1,6 @@
 {
   "name": "design-prodigy",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "A product design partner: UX research, UX checklist, UI design built decision by decision, mobile app UI from a library of real apps, UI checklist, and Figma file organizing with the Organize kit.",
   "author": { "name": "Ainan" },
   "keywords": ["design", "ux", "ui", "mobile", "research", "figma"]
