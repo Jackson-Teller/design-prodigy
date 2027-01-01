@@ -13,6 +13,7 @@ Send the request to one sub-skill:
 | A UX or flow review | `design-prodigy:ux-checklist` |
 | Phone app screens | `design-prodigy:mobile-app-ui` |
 | Any other screen, page, component or visual style | `design-prodigy:ui-design` |
+| Anything that moves: interface motion, Lottie, GIF, film | `design-prodigy:motion` |
 | A visual check: colour, type, layout, icons | `design-prodigy:ui-checklist` |
 | A Figma file organized | `design-prodigy:organize` |
 

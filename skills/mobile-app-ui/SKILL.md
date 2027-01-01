@@ -43,4 +43,6 @@ The library uses many pills, shadows, glass bars and tall buttons. The owner avo
 3. Check it with the list in build.md, fix, then show it and ask: keep or change?
 4. After a yes, build the rest of the flow and its states together. Each screen follows from a tap on the one before.
 
+If a signature moment or other motion was chosen, read `design-prodigy:motion` before building it.
+
 End by offering the UX checklist in one line.

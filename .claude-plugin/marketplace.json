@@ -3,6 +3,6 @@
   "description": "Ainan's design skills",
   "owner": { "name": "Ainan" },
   "plugins": [
-    { "name": "design-prodigy", "source": "./", "description": "UX research, UX and UI checklists, guided UI design, mobile app UI and Figma file organizing." }
+    { "name": "design-prodigy", "source": "./", "description": "UX research, UX and UI checklists, guided UI design, mobile app UI, motion and Figma file organizing." }
   ]
 }

@@ -9,6 +9,7 @@ A design partner for Claude. Ask for "design prodigy", or go straight to a part:
 | `/design-prodigy:ux-checklist` | Checks the UX in six steps, then asks you what to fix |
 | `/design-prodigy:ui-design` | Asks you the decisions in three short rounds, then creates the design |
 | `/design-prodigy:mobile-app-ui` | Designs phone app screens with you, using patterns from about 45 real apps |
+| `/design-prodigy:motion` | Makes things move: interface motion, Lottie, GIFs and short films, with the right tool from 14 libraries |
 | `/design-prodigy:ui-checklist` | Checks the visual design in six steps |
 | `/design-prodigy:organize` | Organizes a Figma file with the Organize kit |
 
@@ -33,5 +34,7 @@ Projects are saved in `design-prodigy/<project>/` in your working folder, so you
 - Prefer one question or one step at a time? Say "one question at a time" or "step by step".
 
 ## Credits
+
+The motion skill draws on the documentation of 14 open source libraries, listed with links in `skills/motion/references/tools.md`. None of their code is included.
 
 The checklists cover the same topics as Supercharge Design's UX Research, UX and UI checklists (supercharge.design), reworded, with notes on how to check. For the originals, go to their site.

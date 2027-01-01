@@ -29,4 +29,6 @@ One question tool call per round. Each question has two to four options, the rec
 3. Check it: contrast 4.5:1, one main action, even spacing, long and missing content fits. Fix, then show it and ask: keep or change?
 4. After a yes, build the other screens and the states in scope (empty, loading, error, success) together.
 
+If motion was chosen, read `design-prodigy:motion` before building it.
+
 End by offering the UX checklist in one line.
